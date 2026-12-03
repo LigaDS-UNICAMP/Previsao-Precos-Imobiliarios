@@ -79,9 +79,32 @@ previsao-precos-imobiliarios/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
+
+---
+
 ## ▶️ Como Executar Localmente
 
 1. **Clone o repositório:**
-   ```bash
-   git clone [https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git](https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git)
-   cd previsao-precos-imobiliarios
+```bash
+git clone [https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git](https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git)
+cd previsao-precos-imobiliarios
+```
+
+2. **Crie um ambiente virtual e instale as dependências:**
+```bash
+python -m venv venv
+source venv/bin/activate  # No Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+3. **Execute a aplicação Streamlit:**
+```bash
+streamlit run src/app.py
+```
+
+---
+
+## 👥 Equipe Responsável
+* **João Fernando Imune** — *Project Owner / Desenvolvimento* · [GitHub](https://github.com/LigaDS-UNICAMP)
+* **Liga de Ciência de Dados (UNICAMP)** — *Gestão & Revisão Técnica*
