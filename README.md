@@ -79,3 +79,9 @@ previsao-precos-imobiliarios/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+## ▶️ Como Executar Localmente
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git](https://github.com/LigaDS-UNICAMP/previsao-precos-imobiliarios.git)
+   cd previsao-precos-imobiliarios
